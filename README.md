@@ -1,10 +1,8 @@
 # ClosetMatch
 
-**Your clothes. Your style. Better together.**
+Build a digital wardrobe, plan outfits and track which combinations you actually wear. Try the included sample wardrobe in Expo before connecting a Supabase backend.
 
-ClosetMatch is an AI-powered personal closet, outfit recommendation, wardrobe history, laundry tracking, outfit planning, and private Mirror Check application.
-
-It learns from what you actually own, save, wear, rate, replace, and confirm — not from generic fashion rules alone.
+[Quick start](#quick-start) · [Demo mode](#demo-mode) · [Recommendation engine](docs/RECOMMENDATION_ENGINE.md) · [Privacy](docs/PRIVACY.md)
 
 ## Features (MVP)
 
@@ -20,10 +18,6 @@ It learns from what you actually own, save, wear, rate, replace, and confirm —
 - Basic wardrobe analytics & cost-per-wear
 - Supabase migrations, RLS, private storage buckets
 - Automated unit tests for recommendations, schemas, and pairing scores
-
-## Screenshots
-
-_Add Expo Go / simulator screenshots here after first run._
 
 ## Stack
 
@@ -127,6 +121,10 @@ npm test
 - Never use personal images for model training
 - Users can delete photos, export data, and delete accounts
 
+## Contributing
+
+Run `npm test` and `npm run typecheck`. Use sample garments when reporting recommendation or privacy issues. Keep personal photos and backend credentials out of examples.
+
 ## License
 
-Private / unlicensed unless otherwise specified.
+See the [MIT license](LICENSE).
